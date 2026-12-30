@@ -1,0 +1,7 @@
+# Local KiCad state and autosaves
+*.kicad_prl
+*-backups/
+*.lck
+~*.tmp
+_autosave-*
+.DS_Store
